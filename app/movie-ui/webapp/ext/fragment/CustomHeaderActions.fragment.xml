@@ -1,0 +1,9 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Button
+        id="downloadInvoiceBtn"
+        text="Download Invoice"
+        type="Emphasized"
+        press="onDownloadInvoice" />
+</core:FragmentDefinition>

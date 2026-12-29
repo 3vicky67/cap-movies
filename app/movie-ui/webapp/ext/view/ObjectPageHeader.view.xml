@@ -1,0 +1,28 @@
+<mvc:View
+    controllerName="movie.movieui.ext.controller.ObjectPageExt"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <HBox id="_IDGenHBox1"
+        alignItems="Center"
+        justifyContent="Start">
+
+        <Avatar id="_IDGenAvatar"
+            src="sap-icon://video"
+            displayShape="Square"
+            displaySize="L"/>
+
+        <VBox id="_IDGenVBox" class="sapUiSmallMarginBegin">
+
+            <Title id="_IDGenTitle"
+                text="{title}"
+                level="H2"/>
+
+            <Text id="_IDGenText"
+                text="{releaseDate}"/>
+
+        </VBox>
+
+    </HBox>
+
+</mvc:View>
